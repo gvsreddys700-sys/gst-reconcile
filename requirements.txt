@@ -1,0 +1,11 @@
+streamlit
+pandas
+openpyxl
+python-dotenv
+sqlalchemy
+fuzzywuzzy
+python-Levenshtein
+requests
+openai
+uvicorn
+fastapi
